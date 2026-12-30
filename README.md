@@ -1,3 +1,7 @@
+> [!CAUTION]
+> # 🛑 DO NOT CONTACT ME IN GAME ABOUT THIRD-PARTY CONTENT OR ADD-ONS 🛑
+> **This means no tells, no party chat, no linkshell chat. Do not bring it up in game at all.**
+
 # Pouches
 
 A Windower 4 addon for Final Fantasy XI that automatically uses stacks of consumable items like pouches, coffers, cases, and other self-targeted usable items.
@@ -20,7 +24,7 @@ The addon will find all matching items in your main inventory and use them one a
 ```
 //pouches Gr. Velkk Coffer
 //pouches Lucky Egg
-//pouches528 Gil Coffer
+//pouches 528 Gil Coffer
 //pouches Mog Pell (Red)
 ```
 
@@ -63,7 +67,7 @@ Entering healing mode sets your status to non-idle, which halts the use loop.
 
 ## Tips
 
-For opening large quantities of coffers that drop sellable items, pair this addon with [SellNPC](https://github.com/Ivaar/Windower-addons) to automatically sell junk as your inventory fills up.
+For opening large quantities of coffers that drop sellable items, pair this addon with [SellNPC](https://github.com/linktri3363/SellNPC) to automatically sell junk as your inventory fills up.
 
 ## Credits
 
